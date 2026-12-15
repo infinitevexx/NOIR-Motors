@@ -121,3 +121,30 @@ vehicle manufacturer.
 Designed and developed by Nikoleta.
 
 2026 — NØIR MOTORS
+
+
+
+## 3D Model Credits
+
+All 3D vehicle models are sourced from Sketchfab
+and licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).
+
+| Vehicle | Creator | Original Model |
+|---|---|---|
+| BMW M5 F10 | DisneyCars | [Sketchfab](https://sketchfab.com/3d-models/2013-bmw-m5-f10-a15e3c976d08487c9464f11aa8c4671a) |
+| BMW M4 F82 | fvrenbld | [Sketchfab](https://sketchfab.com/3d-models/bmw-m4-f82-d5ef4f7ef9de458fb2e0c8acf84d0231) |
+| Porsche Panamera Turbo | Galaxy Car Showroom | [Sketchfab](https://sketchfab.com/3d-models/2010-porsche-panamera-turbo-bf9186606d40493fb72274ff40f4269d) |
+| Mercedes-Benz C63 AMG Black Series | DisneyCars | [Sketchfab](https://sketchfab.com/3d-models/2012-mercedes-benz-c63-amg-black-series-w204-579aa14ef12e4f3da84367337ac876b2) |
+| Audi RS7 | DrBanana | [Sketchfab](https://sketchfab.com/3d-models/audi-rs7-2014-384931e3cff9451db310bc74e45b99b6) |
+| Bugatti Veyron Super Sport | Ddiaz Design | [Sketchfab](https://sketchfab.com/3d-models/2010-bugatti-veyron-164-super-sport-431-kmh-0bafa5fd4e754305b01e67510143fdc8) |
+
+License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+Modifications include dynamic exterior paint colors
+and material adjustments for the interactive
+vehicle configurator.
+
+All original model credits belong to their
+respective creators. No ownership of the original
+3D assets is claimed.
