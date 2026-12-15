@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NØIR MOTORS | Favorites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="favorites-page">
+
+    <nav class="navbar">
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <a href="index.html" class="logo">NØIR MOTORS</a>
+
+        <div class="nav-links">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#inventory">Inventory</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+        <button id="favoritesBtn">♥ Favorites</button>
+    </nav>
+
+    <section class="inventory">
+        <a href="index.html#inventory" class="back-link">
+            ← Back to Inventory
+        </a>
+
+        <div class="section-heading">
+            <span>01 / YOUR COLLECTION</span>
+            <h2>YOUR FAVORITES.</h2>
+            <p>Exceptional vehicles. Your selection.</p>
+        </div>
+
+        <div class="cars-grid" id="favoritesGrid"></div>
+    </section>
+
+    <footer class="site-footer" aria-label="Site footer">
+        <div><a class="logo" href="index.html#home">NØIR MOTORS</a>
+            <p>Power. Precision. Presence.</p>
+        </div>
+        <div>
+            <h3>Explore</h3><a href="index.html#inventory">Inventory</a><a href="index.html#about">About</a><a
+                href="index.html#contact">Contact</a>
+        </div>
+        <div>
+            <h3>Location</h3>
+            <p>Vilnius, Lithuania</p><small>Concept showroom</small>
+        </div>
+        <div>
+            <h3>Working hours</h3>
+            <dl class="footer-hours">
+                <dt>Monday–Friday</dt>
+                <dd>09:00–18:00</dd>
+                <dt>Saturday</dt>
+                <dd>10:00–15:00</dd>
+                <dt>Sunday</dt>
+                <dd>Closed</dd>
+            </dl><small>Illustrative hours</small>
+        </div>
+        <small class="footer-bottom">© 2026 NØIR MOTORS · Portfolio concept, not a real dealership.</small>
+    </footer>
+    <script src="cars.js"></script>
+    <script src="favorites.js"></script>
+
+</body>
+
+</html>

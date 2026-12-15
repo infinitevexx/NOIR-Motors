@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NØIR MOTORS</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body class="home-page">
+    <nav class="navbar">
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <a href="#home" class="logo">NØIR MOTORS</a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#inventory">Inventory</a>
+            <a href="#about">About</a>
+            <a href="#contact" class="nav-contact">Contact</a>
+
+        </div>
+
+        <button id="favoritesBtn">♡ Favorites</button>
+    </nav>
+    <section class="hero" id="home">
+
+
+        <div class="hero-content">
+            <span class="hero-label">01 / AUTOMOTIVE EXCELLENCE</span>
+
+            <h1>BEYOND<br>PERFORMANCE.</h1>
+
+            <p>Power. Precision. Presence.</p>
+
+            <a id="exploreBtn" href="#inventory">
+                Explore Collection →
+            </a>
+            <a class="hero-contact" href="#contact">Contact us →</a>
+        </div>
+
+        <a class="scroll-cue" href="#inventory">SCROLL TO EXPLORE ↓</a>
+    </section>
+
+    <section class="inventory" id="inventory">
+        <div class="section-heading">
+            <span>02 / THE COLLECTION</span>
+            <h2>EXCLUSIVE INVENTORY.</h2>
+            <p>Six icons. One philosophy.</p>
+        </div>
+
+        <div class="cars-grid" id="carsGrid"></div>
+    </section>
+    <section class="about" id="about">
+        <span>03 / OUR PHILOSOPHY</span>
+
+        <h2>MORE THAN A MACHINE.</h2>
+
+        <p>
+            NØIR MOTORS brings together exceptional vehicles
+            defined by performance, character and timeless design.
+            Every detail matters. Every drive tells a story.
+        </p>
+    </section>
+    <section id="contact" class="contact-section" aria-labelledby="contactHeading">
+        <div><span>04 / GET IN TOUCH</span>
+            <h2 id="contactHeading">LET'S TALK.</h2>
+            <p>Discover your next exceptional vehicle.</p>
+        </div>
+        <form id="contactForm"><label>Full name<input name="name" required
+                    autocomplete="name"></label><label>Email<input type="email" name="email" required
+                    autocomplete="email"></label><label>Message<textarea name="message" rows="5"
+                    required></textarea></label><button type="submit">Send message →</button>
+            <p id="contactStatus" role="status">Demo form — messages are not sent.</p>
+        </form>
+    </section>
+    <footer class="site-footer" aria-label="Site footer">
+        <div><a class="logo" href="index.html#home">NØIR MOTORS</a>
+            <p>Power. Precision. Presence.</p>
+        </div>
+        <div>
+            <h3>Explore</h3><a href="index.html#inventory">Inventory</a><a href="index.html#about">About</a><a
+                href="index.html#contact">Contact</a>
+        </div>
+        <div>
+            <h3>Location</h3>
+            <p>Vilnius, Lithuania</p><small>Concept showroom</small>
+        </div>
+        <div>
+            <h3>Working hours</h3>
+            <dl class="footer-hours">
+                <dt>Monday–Friday</dt>
+                <dd>09:00–18:00</dd>
+                <dt>Saturday</dt>
+                <dd>10:00–15:00</dd>
+                <dt>Sunday</dt>
+                <dd>Closed</dd>
+            </dl><small>Illustrative hours</small>
+        </div>
+        <small class="footer-bottom">© 2026 NØIR MOTORS · Portfolio concept, not a real dealership.</small>
+    </footer>
+    <script src="cars.js"></script>
+    <script src="script.js"></script>
+
+
+</body>
+
+
+</html>
